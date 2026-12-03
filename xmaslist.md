@@ -2,6 +2,7 @@
 
 ## Misc
 
+* [Rebel Alliance PVC Patch](https://a.co/d/0gVrxlCj)
 * [Magic Johnson Funko Pop!](https://a.co/d/hW1qTmC)
 * [Lionel Pennsylvania Flyer Electric O Gauge Train Set](https://www.amazon.com/Pennsylvania-Flyer-LionChief-Set-Bluetooth/dp/B08WCN9Z2R/)
 
@@ -20,7 +21,6 @@
 
 * [The Ultimate Liverpool F.C. Trivia Book](https://a.co/d/9wDSSxH) by Ray Walker - Paperback
 * [Swedish Carving Techniques](https://www.amazon.com/dp/1627106731/) by Wille Sundqvist - Paperback
-* [Geddy Lee's Big Beautiful Book of Bass](https://www.amazon.com/Geddy-Lees-Beautiful-Book-Bass/) by Geddy Lee - Hardcover
 * [Bring the Noise: The Jürgen Klopp Story](https://www.amazon.com/Bring-Noise-J%C3%BCrgen-Klopp-Story/dp/1568589573/) by Raphael Honigstein
 
 ## Clothing
