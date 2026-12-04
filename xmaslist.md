@@ -4,7 +4,7 @@
 
 * [Rebel Alliance PVC Patch](https://a.co/d/0gVrxlCj)
 * [Magic Johnson Funko Pop!](https://a.co/d/hW1qTmC)
-* [Lionel Pennsylvania Flyer Electric O Gauge Train Set](https://www.amazon.com/Pennsylvania-Flyer-LionChief-Set-Bluetooth/dp/B08WCN9Z2R/)
+* [Lionel Pennsylvania Flyer Electric O Gauge Train Set](https://a.co/d/0dUm4jgC)
 
 ## Fountain Pens
 
