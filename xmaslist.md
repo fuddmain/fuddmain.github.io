@@ -11,7 +11,7 @@
 * [Ti Fulcro Leva Tool](https://countycomm.com/collections/all/products/ti-fulcro-leva-tool) - Order by 12/16!
 * [Forever TI-Bread Clip - 2 Pack](https://countycomm.com/collections/all/products/forever-ti-bread-clip-2-pack-overrun) - Order by 12/16!
 * [Ti Picky](https://countycomm.com/collections/all/products/ti-picky-by-maratac) - Order by 12/16!
-* [2" Ti Hooligan Forced Entry Too](https://countycomm.com/collections/all/products/2-ti-hooligan-forced-entry-tool-titanium)
+* [2" Ti Hooligan Forced Entry Tool](https://countycomm.com/collections/all/products/2-ti-hooligan-forced-entry-tool-titanium) - Order by 12/16!
 
 ## Fountain Pens
 
@@ -21,8 +21,11 @@
 
 ## Comics/Manga
 
+* [Vinland Saga 14](https://a.co/d/005bNYNV) by Makoto Yukimura
+* [Vinland Saga 15](https://a.co/d/0fAxqJ2C) by Makoto Yukimura
 * [Fullmetal Alchemist: Fullmetal Edition, Vol. 10](https://www.amazon.com/dp/1421599929/) by Hiromu Arakawa
 * [Fullmetal Alchemist: Fullmetal Edition, Vol. 11](https://www.amazon.com/dp/1421599945/) by Hiromu Arakawa
+* [Billy Bat Volume 1](https://a.co/d/06Wx4rbf)
 
 ## Books
 
