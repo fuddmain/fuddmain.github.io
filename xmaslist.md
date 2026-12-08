@@ -24,7 +24,7 @@
 * [Vinland Saga 15](https://a.co/d/0fAxqJ2C) by Makoto Yukimura
 * [Fullmetal Alchemist: Fullmetal Edition, Vol. 10](https://www.amazon.com/dp/1421599929/) by Hiromu Arakawa
 * [Fullmetal Alchemist: Fullmetal Edition, Vol. 11](https://www.amazon.com/dp/1421599945/) by Hiromu Arakawa
-* [Billy Bat Volume 1](https://a.co/d/06Wx4rbf)
+* [Billy Bat Volume 1](https://a.co/d/06Wx4rbf) by Naoki Urasawa, Takashi Nagasaki
 
 ## Books
 
