@@ -38,6 +38,7 @@
 
 ## Yo-yo
 
+* [One Drop Free State](https://onedropyoyos.com/store/) - Color: Blue Shells with Orange Hardware
 * [YoYoStringLab Nytro String](https://shop.yoyoexpert.com/collections/yo-yo-string/products/nytro-string-by-yoyostringlabs) - 5 pack; Color: Neon Orange; Multiple Please
 * [YoYoExpert Velvet Bag](https://shop.yoyoexpert.com/collections/bags-cases/products/yoyoexpert-yoyo-velvet-bag) - Color: Any; Need multiples
 
