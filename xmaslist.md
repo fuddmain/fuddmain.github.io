@@ -3,7 +3,6 @@
 ## Misc
 
 * [Rebel Alliance PVC Patch](https://a.co/d/0gVrxlCj)
-* [Magic Johnson Funko Pop!](https://a.co/d/hW1qTmC)
 
 ## Tools
 
