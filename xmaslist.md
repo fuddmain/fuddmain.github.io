@@ -28,6 +28,9 @@
 ## Books
 
 * [Murdle: Volume 1](https://a.co/d/04mahbv8)
+* [A City on Mars](https://a.co/d/08b3P5Dt) by Kelly Weinersmith, Zach Weinersmith - Paperback
+* [Sandwiches of History](https://a.co/d/02BwosWc) by Barry W. Enderwick - Hardcover
+* [Stacked: The Art of the Perfect Sandwich](https://a.co/d/04ZxHYZm) by Owen Han - Hardcover
 * [The Ultimate Liverpool F.C. Trivia Book](https://a.co/d/9wDSSxH) by Ray Walker - Paperback
 * [Swedish Carving Techniques](https://www.amazon.com/dp/1627106731/) by Wille Sundqvist - Paperback
 * [Bring the Noise: The Jürgen Klopp Story](https://www.amazon.com/Bring-Noise-J%C3%BCrgen-Klopp-Story/dp/1568589573/) by Raphael Honigstein
